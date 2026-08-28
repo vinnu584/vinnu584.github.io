@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vinay Kumar Dachepalli — Data & AI Engineer</title>
+<meta name="description" content="Portfolio of Vinay Kumar Dachepalli, Data & AI Engineer in Munich, Germany — ETL pipelines, machine learning, and generative AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="starfield"></div>
+<div class="page-stars" id="pageStars"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="brand">VINAY</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="avatar-ring animate-float">
+      <div class="avatar">👨‍💻</div>
+    </div>
+    <h1 class="hero-name liquid-gradient">Vinay Kumar Dachepalli</h1>
+    <p class="hero-tagline">Turning raw data into decisions — one pipeline, one model at a time.</p>
+    <p class="hero-location">📍 Munich, Germany</p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary">🚀 Explore My Work</a>
+      <a href="assets/Vinay_Kumar_Dachepalli_Resume.pdf" class="btn btn-ghost" download>⬇ Download Resume</a>
+    </div>
+    <div class="scroll-cue"><span></span></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-grid">
+      <p class="about-text">
+        Data &amp; AI engineer pursuing an M.Sc. in Data Science &amp; Business Intelligence in Munich, with
+        hands-on experience designing ETL/ELT pipelines, building ML models, and developing BI dashboards
+        that translate complex data into concrete recommendations. Applies modern AI tools including Claude
+        and ChatGPT as a natural part of analysis and development workflows. Combines strong analytical
+        thinking with the technical depth to work across data engineering, machine learning, and generative AI,
+        delivering pragmatic, production-ready solutions in collaborative, cross-functional environments.
+      </p>
+      <div class="about-cards">
+        <div class="glass-card">
+          <h3>🎓 Education</h3>
+          <p><strong>ISM Munich</strong> — M.Sc. Data Science &amp; BI<br><span class="muted">2025 – Present</span></p>
+          <p><strong>IMT Ghaziabad</strong> — Accelerated Program in Data Science &amp; BI<br><span class="muted">2025</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <h2 class="section-title">Experience</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="glass-card">
+          <div class="card-head">
+            <h3>Founder &amp; CEO</h3>
+            <span class="badge">2015 – 2025</span>
+          </div>
+          <p class="muted">Raghavendra Distributors · Hyderabad, India</p>
+          <ul>
+            <li>Designed and deployed end-to-end ETL pipelines and automated data workflows to support demand planning, sales forecasting, and operational reporting across a multi-brand distribution operation</li>
+            <li>Developed predictive analytics systems for customer segmentation and inventory optimization, translating raw sales data into concrete, actionable business decisions</li>
+            <li>Onboarded and scaled 10+ new brand partnerships, driving up to 60% market share growth for partner brands in their respective regional segments</li>
+          </ul>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="glass-card">
+          <div class="card-head">
+            <h3>Co-Founder</h3>
+            <span class="badge">2018 – 2025</span>
+          </div>
+          <p class="muted">MY Earth Organisation (NGO) · India</p>
+          <ul>
+            <li>Partnered with government stakeholders to develop and execute environmental sustainability initiatives using data-driven approaches</li>
+            <li>Led large-scale data collection, transformation, and analysis efforts to support environmental monitoring and impact assessment</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h2 class="section-title">Projects</h2>
+    <div class="project-grid">
+
+      <a class="project-bubble glass-card" href="https://github.com/vinnu584" target="_blank" rel="noopener">
+        <span class="bubble-glow"></span>
+        <h3>Demand Forecasting System</h3>
+        <p class="muted">Paulaner Sales Planning · 2026</p>
+        <p>Two-stage LightGBM pipeline (classification + regression) across 129 SKUs and 130 customers, engineering 48 features from 265,000+ weekly sales records. ~88% accuracy predicting sales occurrence, 35% error reduction vs. a naive baseline.</p>
+        <div class="tags"><span>Python</span><span>LightGBM</span><span>scikit-learn</span><span>pandas</span></div>
+      </a>
+
+      <a class="project-bubble glass-card" href="https://github.com/vinnu584/Diamond-price-prediction" target="_blank" rel="noopener">
+        <span class="bubble-glow"></span>
+        <h3>Diamond Price Prediction</h3>
+        <p class="muted">ML Regression</p>
+        <p>End-to-end ML pipeline predicting diamond prices with XGBoost and LightGBM, deployed via a Flask web application covering the full workflow from preprocessing to production.</p>
+        <div class="tags"><span>XGBoost</span><span>LightGBM</span><span>Flask</span></div>
+      </a>
+
+      <a class="project-bubble glass-card" href="https://github.com/vinnu584/gemini-chatbot" target="_blank" rel="noopener">
+        <span class="bubble-glow"></span>
+        <h3>Gemini Chatbot</h3>
+        <p class="muted">Generative AI</p>
+        <p>Generative AI chatbot integrating the Google Gemini LLM, with full API integration and conversational AI system design for practical business use cases.</p>
+        <div class="tags"><span>Gemini API</span><span>LLM</span><span>Python</span></div>
+      </a>
+
+      <a class="project-bubble glass-card" href="https://github.com/vinnu584/End-to-end-movie-recommendation-system" target="_blank" rel="noopener">
+        <span class="bubble-glow"></span>
+        <h3>Movie Recommendation System</h3>
+        <p class="muted">End-to-End ML</p>
+        <p>Recommendation system combining Collaborative Filtering and Content-Based Filtering techniques, implemented end-to-end in a production environment.</p>
+        <div class="tags"><span>Python</span><span>Recommenders</span></div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <h2 class="section-title liquid-gradient">Skills Matrix</h2>
+    <div class="skills-orbit">
+      <div class="skill-node" style="--i:0"><span>ETL &amp; Data Engineering</span></div>
+      <div class="skill-node" style="--i:1"><span>BI &amp; Analytics</span></div>
+      <div class="skill-node" style="--i:2"><span>ML &amp; Modeling</span></div>
+      <div class="skill-node" style="--i:3"><span>Generative AI</span></div>
+      <div class="skill-node" style="--i:4"><span>Programming</span></div>
+      <div class="skill-node" style="--i:5"><span>Cloud</span></div>
+      <div class="orbit-core">VKD</div>
+    </div>
+    <div class="skills-grid">
+      <div class="glass-card">
+        <h3>Data Engineering &amp; ETL</h3>
+        <div class="tags"><span>ETL/ELT design</span><span>Workflow automation</span><span>KNIME</span><span>n8n</span><span>API integration</span><span>SQL</span></div>
+      </div>
+      <div class="glass-card">
+        <h3>Data Analytics &amp; BI</h3>
+        <div class="tags"><span>Tableau</span><span>Dashboard design</span><span>Matplotlib</span><span>Seaborn</span><span>KNIME</span></div>
+      </div>
+      <div class="glass-card">
+        <h3>Data &amp; AI</h3>
+        <div class="tags"><span>Regression</span><span>Random Forest</span><span>XGBoost</span><span>LightGBM</span><span>RAG</span><span>Multi-agent AI</span></div>
+      </div>
+      <div class="glass-card">
+        <h3>AI-Assisted Development</h3>
+        <div class="tags"><span>Claude</span><span>ChatGPT</span><span>Gemini API</span><span>Prompt Engineering</span><span>LLM Evaluation</span></div>
+      </div>
+      <div class="glass-card">
+        <h3>Programming &amp; Core Tools</h3>
+        <div class="tags"><span>Python</span><span>NumPy</span><span>Pandas</span><span>TensorFlow/Keras</span><span>SQL</span><span>Flask</span><span>Git</span></div>
+      </div>
+      <div class="glass-card">
+        <h3>Cloud &amp; Infrastructure</h3>
+        <div class="tags"><span>AWS</span><span>Azure</span><span>Cloud ML platforms</span><span>Containerization</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="section">
+    <h2 class="section-title">Certifications</h2>
+    <div class="cert-list">
+      <div class="glass-card cert-item">
+        <span>🏅</span>
+        <div>
+          <h3>IBM AI Engineering Professional Certificate</h3>
+          <p class="muted">2026</p>
+        </div>
+      </div>
+      <div class="glass-card cert-item">
+        <span>🏅</span>
+        <div>
+          <h3>Prompt Engineering Specialization — DeepLearning.AI</h3>
+          <p class="muted">2024</p>
+        </div>
+      </div>
+      <div class="glass-card cert-item">
+        <span>🏅</span>
+        <div>
+          <h3>SQL for Data Analysis — Simplilearn</h3>
+          <p class="muted">2024</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <h2 class="section-title liquid-gradient">Let's Connect</h2>
+    <p class="hero-tagline">Open to opportunities in data engineering, ML, and applied AI.</p>
+    <div class="contact-grid">
+      <a class="glass-card contact-card" href="mailto:vinaykumard95@gmail.com">
+        <span>✉️</span> vinaykumard95@gmail.com
+      </a>
+      <a class="glass-card contact-card" href="tel:+4915510866722">
+        <span>📞</span> +49 15510866722
+      </a>
+      <a class="glass-card contact-card" href="https://linkedin.com/in/vinay-kumar-dachepalli-653278287" target="_blank" rel="noopener">
+        <span>💼</span> LinkedIn
+      </a>
+      <a class="glass-card contact-card" href="https://github.com/vinnu584" target="_blank" rel="noopener">
+        <span>🐙</span> GitHub
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> Vinay Kumar Dachepalli. Built with HTML, CSS &amp; JS.</p>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
